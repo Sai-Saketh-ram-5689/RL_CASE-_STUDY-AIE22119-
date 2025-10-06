@@ -1,0 +1,2 @@
+total_timesteps,final_mean_reward,final_mean_length,final_value_loss,final_policy_loss,final_entropy,training_duration_minutes,best_eval_reward,final_eval_reward,eval_episodes,reward_improvement_percent
+20480,-602.0,3846.6,,,,8.583333333333334,-42.0,-42.0,5,

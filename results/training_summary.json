@@ -1,0 +1,13 @@
+{
+  "total_timesteps": "20480",
+  "final_mean_reward": -602.0,
+  "final_mean_length": 3846.6,
+  "final_value_loss": NaN,
+  "final_policy_loss": NaN,
+  "final_entropy": NaN,
+  "training_duration_minutes": 8.583333333333334,
+  "best_eval_reward": -42.0,
+  "final_eval_reward": -42.0,
+  "eval_episodes": 5,
+  "reward_improvement_percent": NaN
+}
