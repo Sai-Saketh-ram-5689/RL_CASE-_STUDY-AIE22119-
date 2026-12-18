@@ -11,7 +11,10 @@ A course case study that trains a PPO agent with Stable-Baselines3 on a Missile 
 training/train_ppo_missile_command.py   PPO training with checkpoint and evaluation callbacks
 test_env.py                             smoke test: create the environment, reset and step
 analyze_results.py                      plots and summary from the training logs
-results/                                checkpoints, TensorBoard logs, evaluation data and plots
+results/ppo_missile_command/            main run (20,480 timesteps): final, best-evaluation and 20,000-step
+                                        checkpoints, evaluations.npz, progress.csv, TensorBoard logs
+results/ppo_missile_command_test/       128-timestep smoke run of the training script, with its checkpoints
+results/*.png, *.json, *.csv            plots and summaries from analyze_results.py
 TODO.md                                 setup notes
 ```
 
@@ -46,7 +49,7 @@ python analyze_results.py
 ## Limitations
 
 - Very short training run; no hyperparameter tuning
-- `results/` holds several model checkpoints of about 20 MB each
+- `results/` holds several model checkpoints of about 20 MB each. Each one has different weights, so they are kept
 
 ## Credits
 
