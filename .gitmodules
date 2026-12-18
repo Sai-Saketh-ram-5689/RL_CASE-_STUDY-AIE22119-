@@ -1,0 +1,3 @@
+[submodule "gym_missile_command"]
+	path = gym_missile_command
+	url = https://github.com/ElieKadoche/missile_command.git

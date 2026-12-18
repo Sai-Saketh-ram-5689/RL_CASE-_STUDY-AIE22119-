@@ -31,13 +31,13 @@ Rewards stayed negative. At about 20,000 timesteps the run is far shorter than A
 
 ## Setup
 
-The environment code (`gym_missile_command`) was used as a separate package and is not included in this
-repository: the folder is a Git submodule pointer without a `.gitmodules` entry, so cloning does not fetch it.
-Install that package separately before running:
+The environment is [`gym_missile_command`](https://github.com/ElieKadoche/missile_command) by Elie Kadoche
+(MIT License), included as a Git submodule pinned to the commit used for these runs. Clone with submodules:
 
 ```bash
-pip install stable-baselines3 matplotlib seaborn pandas
-pip install -e ./gym_missile_command      # after obtaining the environment package
+git clone --recurse-submodules https://github.com/Sai-Saketh-ram-5689/RL_CASE-_STUDY-AIE22119-.git
+cd RL_CASE-_STUDY-AIE22119-
+pip install -r requirements.txt           # includes the environment as an editable package
 python test_env.py
 python training/train_ppo_missile_command.py
 python analyze_results.py
@@ -46,5 +46,9 @@ python analyze_results.py
 ## Limitations
 
 - Very short training run; no hyperparameter tuning
-- Environment source not included, so the results cannot be reproduced from this repository alone
 - `results/` holds several model checkpoints of about 20 MB each
+
+## Credits
+
+The Missile Command environment is [ElieKadoche/missile_command](https://github.com/ElieKadoche/missile_command)
+(MIT License). Its code lives in the submodule and keeps its own license.

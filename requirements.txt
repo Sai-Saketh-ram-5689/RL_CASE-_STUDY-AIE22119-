@@ -1,0 +1,6 @@
+stable-baselines3
+numpy
+pandas
+matplotlib
+seaborn
+-e ./gym_missile_command   # environment submodule (git clone --recurse-submodules)
